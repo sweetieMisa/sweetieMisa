@@ -21,5 +21,5 @@ mood: Готов удивлять 🚀
 ```
 <br/>
 <div align="center">
-  <img src="https://raw.githubusercontent.com"/sweetieMisa/sweetieMisa/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/sweetieMisa/sweetieMisa/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
