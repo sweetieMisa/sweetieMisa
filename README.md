@@ -6,6 +6,7 @@
 
 <img src="https://img.shields.io/badge/Status-Online-7aa2f7?style=for-the-badge" alt="Status" />
 <img src="https://img.shields.io/badge/Vibe-Cyberpunk-bb9af7?style=for-the-badge" alt="Vibe" />
+<img src="https://komarev.com" alt="Views" />
 
 </div>
 
