@@ -13,7 +13,7 @@
 
 ### ⚡ Обо мне:
 ```yaml
-user: sweetieMisa
+user: sweetie misa
 level: Новичок, который уже делает красиво
 status: Изучаю GitHub прямо с телефона 📱
 mood: Готов удивлять 🚀
