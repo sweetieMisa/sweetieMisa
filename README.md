@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=435&lines=Привет,+я+sweetieMisa!+👋;Добро+пожаловать+в+мой+GitHub;Делаю+красоту+с+телефона+📱" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=435&lines=Hi,+I'm+sweetieMisa!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile;Building+cool+stuff+from+mobile+%F0%9F%93%B1" alt="Typing SVG" />
 
 <br/>
 
