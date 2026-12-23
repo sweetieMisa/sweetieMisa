@@ -18,6 +18,7 @@ user: sweetie misa
 level: Новичок, который уже делает красиво
 status: Изучаю GitHub прямо с телефона 📱
 mood: Готов удивлять 🚀
+```
 <br/>
 <div align="center">
   <img src="https://raw.githubusercontent.com"/sweetieMisa/sweetieMisa/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
